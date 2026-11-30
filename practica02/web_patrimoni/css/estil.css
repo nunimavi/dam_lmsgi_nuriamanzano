@@ -1,0 +1,161 @@
+/* ESTILS GENERALS */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f6f8;
+  color: #222222;
+}
+
+/* HEADER */
+header {
+  background-color: #1f4e3d;
+  color: #ffffff;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 24px;
+}
+/* NAVEGACIÓ */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 10px;
+  background-color: #2d6a4f;
+}
+
+nav a:hover {
+  background-color: #40916c;
+}
+
+/* Marca visualment l'enllaç de la pàgina activa */
+nav a[aria-current="page"] {
+  background-color: #ffffff;
+  color: #1f4e3d;
+  font-weight: bold;
+}
+
+/* CONTINGUT PRINCIPAL */
+main {
+  width: 85%;
+  margin: 25px auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #cccccc;
+}
+
+h2 {
+  color: #1f4e3d;
+  margin-bottom: 12px;
+}
+
+/* Cita */
+blockquote {
+  margin-top: 15px;
+  padding: 12px 16px;
+  border-left: 4px solid #1f4e3d;
+  background-color: #eef4f1;
+  font-style: italic;
+}
+
+blockquote footer {
+  background-color: transparent;
+  color: #333333;
+  padding: 6px 0 0 0;
+  margin-top: 0;
+  text-align: left;
+  font-style: normal;
+  font-weight: bold;
+}
+
+/* Taula */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1f4e3d;
+}
+
+th,
+td {
+  border: 1px solid #bbbbbb;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f4e3d;
+  color: #ffffff;
+}
+
+tfoot td {
+  background-color: #eeeeee;
+  font-weight: bold;
+}
+
+/* Llistes, imatges i vídeo */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: #1f4e3d;
+}
+
+figure {
+  margin-top: 18px;
+}
+
+figcaption {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Evita que la imatge o el vídeo surtin de la caixa */
+figure img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1f4e3d;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
