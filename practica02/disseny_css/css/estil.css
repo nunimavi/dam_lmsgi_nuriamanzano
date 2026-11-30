@@ -1,0 +1,121 @@
+/* ESTILS GENERALS */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #ecf0f1; /* Fons general de la pàgina */
+  color: #2c3e50;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* HEADER AMB FLEXBOX */
+header {
+  width: 100%;
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between; /* Títol a l'esquerra i navegació a la dreta */
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex; /* Navegació horitzontal */
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.25s ease;
+}
+
+/* Efecte hover als enllaços de navegació */
+nav a:hover {
+  color: #2ecc71;
+  text-decoration: underline;
+}
+
+/* CONTINGUT PRINCIPAL */
+main {
+  width: 70%; /* 70% d'amplada */
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+article {
+  background-color: #ffffff;
+  border-left: 4px solid #27ae60; /* Vora esquerra de 4px */
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); /* Ombra suau */
+}
+
+article h2 {
+  color: #1e8449;
+  margin-bottom: 8px;
+}
+
+/* BARRA LATERAL */
+aside {
+  width: 28%; /* 28% d'amplada */
+  margin-left: auto; /* Ocupa el 2% restant d'espai entre main i aside */
+  padding: 25px 20px;
+  background-color: #ecf0f1;
+}
+
+aside h2 {
+  color: #1e8449;
+  margin-bottom: 12px;
+}
+
+aside ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+/* Llista amb punts */
+aside ul li::marker {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+aside li {
+  margin-bottom: 8px;
+}
+
+/* FOOTER*/
+footer {
+  width: 100%;
+  margin-top: auto;
+  background-color: #2c3e50;
+  color: #bdc3c7;
+  text-align: center; /* Centrat */
+  padding: 18px;
+}
+
+/* ADAPTACIÓ RESPONSIVE */
+@media (max-width: 768px) {
+  main,
+  aside {
+    width: 100%;
+  }
+}
